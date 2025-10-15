@@ -14,3 +14,14 @@ The project is currently separated in three main layers
 > - `View`: SwiftUI Views that display results and screens to users and take input that is requested to the ViewModel
 > - `ViewModel`: Formats data and user input to pass it to the UseCase.
 
+# Coverage
+
+Aim to cover >=80% coverage on Domain Layer and Repository Interfaces at least. 
+
+# Workflow steps
+
+1. Create a branch from `develop` named as `issue-id` ([User Story Id])
+2. Commit changes, add/update unit tests as needed. 
+3. Lint before submitting PR.
+4. Add `copilot` as reviewer.
+5. Wait for approvals to merge.
