@@ -1,4 +1,4 @@
-Welcome to the DnDWorld wiki!
+Welcome to the TTRPG Character Forge's wiki!
 
 # Project structure
 
